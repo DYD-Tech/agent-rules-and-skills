@@ -5,7 +5,7 @@
 ## 每次工作
 
 - 读取并应用 [通用开发规则](rules/中文/development.md)。当前上下文已有最新内容时复用；文件更新或上下文丢失后重读。
-- 应用可用的 clear-communication 技能。当前本地配套仓库入口为 `../communication-skills/skills/clear-communication/SKILL.md`；先使用已安装版本，无已安装版本时读取该路径。若两者都不存在，说明缺失并按通用规则的表达要求继续任务。迁移本仓库时核实路径，不假定其他机器有相邻仓库。
+- 应用可用的 clear-communication 技能。当前本地配套仓库入口为 `../communication-skills/skills/中文/clear-communication/SKILL.md`；先使用已安装版本，无已安装版本时读取该路径。若两者都不存在，说明缺失并按通用规则的表达要求继续任务。迁移本仓库时核实路径，不假定其他机器有相邻仓库。
 - 应用 [文档维护规则](rules/中文/architecture-features-implementation.md)。本仓库的技能入口是 [architecture-features-implementation](skills/中文/architecture-features-implementation/SKILL.md)，满足触发条件时读取并执行，无需用户重复点名。
 
 - 应用 [开发日志规则](rules/中文/development-log.md)，有值得记录的变更时读取 [开发日志技能](skills/中文/development-log/SKILL.md)。

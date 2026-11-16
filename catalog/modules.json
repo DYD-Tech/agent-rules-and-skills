@@ -233,7 +233,7 @@
         "writing",
         "clarity"
       ],
-      "summary": "Apply the external clear-communication skill for clearer output without mirroring its source.",
+      "summary": "Install persistent communication rules and the complete skill from their upstream source.",
       "source": {
         "type": "github",
         "repo": "https://github.com/DYD-Tech/communication-skills",
@@ -241,20 +241,40 @@
         "verification": "2026-10-29: remote main resolved to d3ff615458ae3c608e1e17fb514080cea6716783. Historical evidence only: resolve again at first install or explicit upgrade; verify content and host loading separately.",
         "version_policy": "track-branch"
       },
-      "rule_paths": [],
+      "rule_paths": [
+        "rules/English/clear-communication.md"
+      ],
       "skill_paths": [
         "skills/clear-communication"
       ],
       "requires": [],
       "suggests": [],
       "activation": {
-        "rules": null,
+        "rules": "Include the selected rule text in persistent instructions for every task, independently of skill loading.",
         "skills": [
           {
             "name": "clear-communication",
             "when": "Every task; use a lightweight check for short answers and the skill workflow for complex content"
           }
         ]
+      },
+      "locales": {
+        "en": {
+          "rule_paths": [
+            "rules/English/clear-communication.md"
+          ],
+          "skill_paths": [
+            "skills/clear-communication"
+          ]
+        },
+        "zh-CN": {
+          "rule_paths": [
+            "rules/中文/clear-communication.md"
+          ],
+          "skill_paths": [
+            "skills/中文/clear-communication"
+          ]
+        }
       }
     }
   ]

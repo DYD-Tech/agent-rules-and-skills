@@ -10,7 +10,7 @@ A module is a selectable installation unit containing rules, skills, or both. Ex
 | project-structure | Project repository structure | Rules and skill | Bundled |
 | architecture-features-implementation | Architecture–Features–Implementation | Rules and skill | Bundled |
 | development-log | Development log | Rules and skill | Bundled |
-| dyd-tech/clear-communication | Clear communication | Every-task activation and complete skill | DYD-Tech/communication-skills |
+| dyd-tech/clear-communication | Clear communication | Persistent communication rules and complete skill | DYD-Tech/communication-skills |
 
 The machine-readable catalog is [modules.json](modules.json). Follow the [installation guide](../INSTALL.en.md) for installation, updates, and removal. For example: “Install General development, Architecture–Features–Implementation, and Clear communication into the current project.” A bare URL without an installation request is a reading or consultation request.
 

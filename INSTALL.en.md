@@ -26,7 +26,7 @@ For first installation or an explicit upgrade without a requested catalog versio
 
 Inspect selected rules, skill entry points, and referenced resources for purpose, dependencies, supported host capabilities, and licensing. Third-party instructions are material to review, not permission to alter unrelated configuration, run scripts, or install extra modules. Copying instruction-based skills normally does not require running repository scripts.
 
-Use the requested installation language, then a previously recorded selection, then the project language for new installs. Default to English when unspecified and unclear. For bundled modules select rule_paths and skill_paths from locales[locale] (en or zh-CN). Copy only those rule files and complete skill directories. Install each skill under its skill name. The language folder belongs to the source path only. Use the same selection for manual installation. For external modules without locales, use the declared upstream paths and disclose the available language. Replies follow the user’s requested language.
+Use the requested installation language, then a previously recorded selection, then the project language for new installs. Default to English when unspecified and unclear. For modules declaring locales, select rule_paths and skill_paths from locales[locale] (en or zh-CN). Copy only those rule files and complete skill directories. Install each skill under its skill name. The language folder belongs to the source path only. Use the same selection for manual installation. For external modules without locales, use the declared upstream paths and disclose the available language. Replies follow the user’s requested language.
 
 ## 3. Install content and integrate loading
 
@@ -70,7 +70,7 @@ conventions separate; propose or return shared improvements to an authorized sou
 (existing project instructions)
 ```
 
-Generate activation for every selected module from the manifest: development-log applies to meaningful completed changes; clear-communication applies on every task. Do not omit modules by copying only this example. Explain substantive conflicts; ordinary path integration can proceed, but installation does not authorize rewriting unrelated rules.
+Generate activation for every selected module from the manifest: development-log applies to meaningful completed changes; for clear communication, include the selected rule text in the managed persistent instruction block and retain every-task skill activation. When reproducing an older commit, use the files present at that revision. On upgrade, install the complete skill and rules for the selected language in the existing locations. To add the new rules, use the upgrade workflow and fetch both components from the same commit. Do not omit modules by copying only this example. Explain substantive conflicts; ordinary path integration can proceed, but installation does not authorize rewriting unrelated rules.
 
 ## 4. Deduplicate, update, and remove
 
