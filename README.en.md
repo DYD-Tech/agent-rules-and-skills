@@ -1,5 +1,7 @@
 # Agent Rules and Skills
 
+**Across projects**　Install the [global working rules](rules/English/global.md) separately, once per user. With permission, merge one language into the Codex user instructions (default `~/.codex/AGENTS.md`). Preserve existing instructions. Check `CODEX_HOME` and the higher-priority `AGENTS.override.md` first. Verify the opening and handoff in a new session. Project installation and sync leave user configuration untouched. Update the corresponding section from source.
+
 [简体中文](README.md) | English
 
 Manage development rules and skills across projects and agents from one repository. Maintain content and versions centrally, install selected modules into projects, and adapt loading to each agent. The modules promote verifiable, maintainable development and help users learn from project documentation. Current development version: 0.4.0. This repository, or a user-selected fork, is the single maintenance source; installations must remain traceable and comparable rather than evolving into independent standards.
