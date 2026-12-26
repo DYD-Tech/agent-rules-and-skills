@@ -4,6 +4,8 @@
 
 A module is a selectable installation unit containing rules, skills, or both. External entries record provenance without copying source. Filter by name, aliases, tags, and summary, then inspect the selected files.
 
+The manifest entry `global_rules.codex` records the user rule revision, locales and check command separately. It is outside the five project modules and project lock. Check it at every Codex installation and update using the [guide](../INSTALL.en.md).
+
 | Module ID | English name | Contents | Source |
 | --- | --- | --- | --- |
 | development | General development | One rule file | Bundled |

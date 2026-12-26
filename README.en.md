@@ -1,6 +1,6 @@
 # Agent Rules and Skills
 
-**Across projects**　Install the [global working rules](rules/English/global.md) separately, once per user. With permission, merge one language into the Codex user instructions (default `~/.codex/AGENTS.md`). Preserve existing instructions. Check `CODEX_HOME` and the higher-priority `AGENTS.override.md` first. Verify the opening and handoff in a new session. Project installation and sync leave user configuration untouched. Update the corresponding section from source.
+For each Codex project install or update, follow the [guide](INSTALL.en.md) to check both [global rules](rules/English/global.md) and project files. User-level writes require authorization.
 
 [简体中文](README.md) | English
 
@@ -78,6 +78,6 @@ Use the [manual procedure](INSTALL.en.md#manual-installation): copy the selected
 - [Development log](doc/开发日志/CHANGELOG.md) records completed changes, relevant reasons, and verification results.
 - Other `doc/` research, design, and evaluation records explain development of these modules and are not loaded during normal skill use. These records are currently in Chinese.
 
-See the [feature overview](doc/架构-功能-实现/01-功能全貌.md), [modular design](doc/设计/module-installation-design.md), and [evaluation record](doc/评测/evaluation.md). Skills cannot guarantee model compliance or replace testing and access controls. This repository has not been installed into a personal global environment, and cross-host installation tests remain incomplete.
+See the [feature overview](doc/架构-功能-实现/01-功能全貌.md), [modular design](doc/设计/module-installation-design.md), and [evaluation record](doc/评测/evaluation.md). Skills cannot guarantee model compliance or replace testing and access controls. Installation and read-back of Chinese global rules were verified on one Windows Codex host. Other hosts require separate verification.
 
 Name new documentation categories in the project language: Chinese for Chinese-language projects and English for English-language projects. Existing paths do not change merely because the conversation language changes.

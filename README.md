@@ -1,6 +1,6 @@
 # Agent Rules and Skills
 
-**所有项目共用**　[全局工作规则](rules/中文/global.md)单独安装一次。经用户授权，将所选语言的正文合并到 Codex 用户目录（默认 `~/.codex/AGENTS.md`），保留原有指令。先核对 `CODEX_HOME` 和优先加载的 `AGENTS.override.md`。新会话验证开场和交付。项目安装和同步不改个人配置。更新时对照真源替换对应章节。
+每次安装或更新 Codex 项目，按[安装指南](INSTALL.md)同时检查[全局工作规则](rules/中文/global.md)和项目副本。全局写入需要个人范围授权。
 
 简体中文 | [English](README.en.md)
 
@@ -78,6 +78,6 @@ python tools/audit_installation.py --root <目标项目路径>
 - [开发日志](doc/开发日志/CHANGELOG.md)：已完成的变化、必要原因和验证结果。
 - 其他 `doc/` 研究、设计与评测：开发这些模块的依据，不随普通技能安装加载。
 
-详见 [功能全貌](doc/架构-功能-实现/01-功能全貌.md)、[模块化设计](doc/设计/module-installation-design.md) 和 [验证记录](doc/评测/evaluation.md)。技能并不保证模型遵循，也不能代替测试与权限控制。本仓库未安装到个人全局环境，尚未完成跨宿主安装测试。
+详见 [功能全貌](doc/架构-功能-实现/01-功能全貌.md)、[模块化设计](doc/设计/module-installation-design.md) 和 [验证记录](doc/评测/evaluation.md)。技能并不保证模型遵循，也不能代替测试与权限控制。已验证 Codex 中文全局规则在一台 Windows 设备上的安装与回读，其他宿主需另行验证。
 
 新建文档分类按项目语言命名：中文项目用中文，英文项目用英文；已有目录不因对话语言变化自动改名。

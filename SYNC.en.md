@@ -4,6 +4,8 @@
 
 This repository, or the explicitly selected fork, is the sole maintenance source for reusable rules, skills, and adaptation guidance. Projects hold installations of pinned versions; agent-specific files are derived outputs, not new standards. See [installation](INSTALL.en.md) and [adaptation](adapters/README.en.md).
 
+Run the [two-scope check](INSTALL.en.md) before and after every Codex project sync. Status checks never write personal rules. When changing either global language, maintain both languages and increment `global_rules.codex.revision` in `catalog/modules.json`. This revision is independent of project locks. Do not downgrade for older projects.
+
 ## What identifies the source of truth
 
 The installation record must identify the selected registry repository URL and immutable commit. A selected fork remains authoritative; do not infer authority from origin, a fork's upstream remote, or matching filenames. Switching authority is an explicit change with module, path, and version differences explained.

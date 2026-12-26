@@ -1,5 +1,16 @@
 {
   "schema_version": 1,
+  "global_rules": {
+    "codex": {
+      "scope": "user",
+      "revision": 1,
+      "check": "tools/codex_setup.py",
+      "locales": {
+        "en": "rules/English/global.md",
+        "zh-CN": "rules/中文/global.md"
+      }
+    }
+  },
   "modules": [
     {
       "id": "development",

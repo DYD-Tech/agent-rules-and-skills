@@ -4,6 +4,8 @@
 
 本仓库（或用户明确选择的 fork）是可复用规则、技能及适配约定的唯一维护来源。业务项目保存锁定版本的安装结果，代理专用文件是派生结果，不是新的标准。首次安装见 [INSTALL.md](INSTALL.md)，宿主适配见 [adapters](adapters/README.md)。
 
+Codex 项目每次同步前后都要执行[双范围检查](INSTALL.md)。只查状态时不写个人规则。更新真源的任一语言全局规则时，同步维护两种语言并递增 `catalog/modules.json` 中的 `global_rules.codex.revision`。版本独立于项目锁，不因复现旧项目而降级。
+
 ## 真源是什么
 
 安装记录必须指明用户选定的 registry 仓库 URL 和具体提交。fork 后以用户选择的 fork 为准，不自动回退到原作者仓库，也不把 origin、fork 的 upstream remote 或同名文件猜作真源。切换真源是一项明确变更，要说明模块、路径及版本差异。

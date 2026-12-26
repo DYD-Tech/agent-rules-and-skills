@@ -4,6 +4,25 @@
 
 This workflow is executed by agents and also supports manual installation; it is not an automated installer. The selected repository or fork is the single maintenance source. Project files are derived installations of pinned versions. Follow [SYNC.en.md](SYNC.en.md) for updates and source contributions. Read the [catalog](catalog/README.en.md) and [manifest](catalog/modules.json) first. Do not install this repository's root AGENTS.md as a general rule.
 
+## Codex user and project checks
+
+For each Codex project installation, addition or upgrade, check user rules first and repeat the combined check after project work. Review the script from the verified source checkout. Run from its root with the actual project path. Omit `--root` for user rules alone.
+
+```sh
+python -B tools/codex_setup.py --root "<project path>"
+```
+
+1. The default is read-only. Following [Codex discovery](https://developers.openai.com/codex/guides/agents-md), check the current environment's `CODEX_HOME` (default `~/.codex`). Confirm the intended environment. If the tool cannot run, check manually or report the scope as unverified.
+2. Skip `current`. For `missing`, `update_available` or `unmanaged` (exact manual copy), explain the target file, changes and cross-project impact. Proceed if user-level changes are authorized. Otherwise ask once. If declined or limited to the project, leave personal settings untouched and proceed with project work. Pick one language initially and omit `--locale` on upgrades to retain the existing language across projects.
+3. Only with this authorization, manage the user AGENTS.md block. The command preserves personal text and adopts only an exact manual copy. It does not install project modules.
+
+```sh
+python -B tools/codex_setup.py --apply-global --locale en
+```
+
+4. For `override_active`, local edits, mixed manual copies, damaged markers, differing content at the same revision or a newer installed version, report the difference and preserve the file. Review provenance and intent before merging manually. Never mask conflicts by recomputing the digest. The tool is offline. `current` refers only to the selected catalog.
+5. Report `global.state`, revision and writes separately from `project.local_state`. Project `clean` covers only recorded local content. Expect `no_record` before initial installation. Exit 0 means the requested scopes match, 1 requires attention and 2 indicates a check error. Verify loading in a new session or explicitly report file-only verification.
+
 ## Default: keep content in the project and adapt loading
 
 Keep project rules, complete skill packages, activation instructions, and provenance in the project under version control. Skills are not restricted to personal directories, and loading location does not change the scope of their rules. Consider personal installation by default only for preferences the user explicitly wants across projects.

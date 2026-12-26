@@ -4,6 +4,8 @@
 
 Maintain host loading differences here. Standard content remains in `rules/` and `skills/`, without independent versions for each agent. This directory provides guidance and support evidence, not an automatic converter or a claim that all clients have been tested.
 
+Manage Codex user rules per the [installation guide](../INSTALL.en.md). The tool writes only AGENTS.md, delimiting its block with HTML comments containing revision, language and digest. A nonempty AGENTS.override.md takes priority and blocks user writes.
+
 ## Adaptation order
 
 1. Verify and prefer `.agents/skills/` and `.agent-rules/agent-rules-and-skills/`. Do not choose proprietary directories by brand when shared discovery works. Use host-specific paths only when needed, recording evidence. Distinguish native discovery from file reading; migrate existing installs within authorization and check shadowing instead of blindly keeping both copies.
