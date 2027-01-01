@@ -3,7 +3,7 @@
   "global_rules": {
     "codex": {
       "scope": "user",
-      "revision": 1,
+      "revision": 2,
       "check": "tools/codex_setup.py",
       "locales": {
         "en": "rules/English/global.md",
